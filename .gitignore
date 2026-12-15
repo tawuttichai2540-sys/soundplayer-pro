@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# PyInstaller & Inno Setup build outputs
+build/
+dist/
+installer_output/
+
+# Runtime & user state files
+downloads/
+state.json
+donate_qr.*
+donate_config.json
+smoke_test_ok.txt
+crash.log
+.write_test
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
