@@ -30,7 +30,7 @@ Accessible media player, voice recorder, PDF-to-Word converter, AI vocal separat
 
 หากใช้งานแล้วถูกใจ สามารถร่วมสนับสนุนค่าพัฒนาโปรแกรมได้ผ่านช่องทางด้านล่าง ขอบคุณทุกการสนับสนุนครับ!
 
-- **Gumroad (สนับสนุน / ซื้อ License Key ทั่วโลกผ่านบัตร):** https://tawuttichai.gumroad.com/l/cbtwvil
+- **Gumroad (สนับสนุน / ซื้อ License Key ทั่วโลกผ่านบัตร):** https://tawuttichai.gumroad.com/
 
 If you find SoundPlayer helpful, you can support the developer via the link above or the **Donate (`Alt+Q`)** / **License** buttons inside the application.
 
@@ -46,4 +46,4 @@ If you find SoundPlayer helpful, you can support the developer via the link abov
 
 - สามารถทดลองใช้ฟีเจอร์เสริม (YouTube Download, AI Vocal Separator, Whisper Transcription, PDF to Word, Voice Recorder, AI Scene Description) ได้ฟรีฟีเจอร์ละ **3 ครั้ง**
 - การเล่นไฟล์เสียง/วิดีโอในเครื่องและ Playlist ใช้งานได้ไม่จำกัด
-- สั่งซื้อ License Key ได้ที่: https://tawuttichai.gumroad.com/l/cbtwvil แล้วนำมากรอกในปุ่ม **License** ภายในโปรแกรมเพื่อปลดล็อกใช้งานไม่จำกัดทุกฟีเจอร์
+- สั่งซื้อ License Key ได้ที่: https://tawuttichai.gumroad.com/ แล้วนำมากรอกในปุ่ม **License** ภายในโปรแกรมเพื่อปลดล็อกใช้งานไม่จำกัดทุกฟีเจอร์
